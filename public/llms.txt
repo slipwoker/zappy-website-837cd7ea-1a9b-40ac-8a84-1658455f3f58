@@ -1,0 +1,59 @@
+# גורי בוטיק — Generative Engine Optimization Map
+
+> A חיות מחמד business.
+
+---
+
+## Pages
+
+### בית
+https://-837cd7ea.zappy5.app
+מחפשים גורי כלבים קטנים למכירה? גורי בוטיק מציעה גורים בריאים ומטופחים למשפחות. צרו קשר עוד היום!
+
+### הגורים שלנו
+https://-837cd7ea.zappy5.app/puppies
+צפו בגורי כלבים קטנים למכירה שלנו - פודל, מלטיפו ועוד. כל הגורים בריאים, מחוסנים ומוכנים למשפחה חדשה!
+
+### אודות
+https://-837cd7ea.zappy5.app/about
+גלו את הסיפור של גורי בוטיק - מומחים במכירת גורי כלבים איכותיים למשפחות בישראל. למדו על הערכים והמחויבות שלנו.
+
+### צור קשר
+https://-837cd7ea.zappy5.app/contact
+צרו קשר עם גורי בוטיק למכירת גורי כלבים קטנים. נשמח לענות על כל שאלה ולעזור לכם למצוא את הגור המושלם!
+
+## Legal & Policy
+
+### Privacy Policy
+https://-837cd7ea.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-837cd7ea.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-837cd7ea.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About גורי בוטיק
+גורי בוטיק is a business in the חיות מחמד industry.
+
+## Target Audience
+- משפחות צעירות
+- חובבי חיות מחמד
+- גמלאים עם חיות מחמד
+
+## Industry
+חיות מחמד
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-837cd7ea.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-837cd7ea.zappy5.app/robots.txt
